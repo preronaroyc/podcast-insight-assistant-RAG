@@ -1,0 +1,10 @@
+pydantic
+pydantic-settings
+langchain-text-splitters
+python-dotenv
+fastapi
+langchain-text-splitters
+google.generativeai
+chromadb
+cohere
+pandas

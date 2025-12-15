@@ -1,0 +1,8 @@
+.env
+./my-venv/
+./config/__pycache__/
+./src/domain/__pycache__/
+./src/services/__pycache__/
+./src/storage/__pycache__/
+./src/ustils/__pycache__/
+./data/
